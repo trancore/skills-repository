@@ -9,6 +9,7 @@
 | スキル                                                                       | 用途                                                                              |
 | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | [branch-workflow](skills/branch-workflow/SKILL.md)                           | 既存の変更を保持してGitブランチを作成・切り替え                                   |
+| [worktree-cleanup](skills/worktree-cleanup/SKILL.md)                         | 作業後のGitワークツリーを調べ、ユーザーが承認した対象を削除                        |
 | [commit-workflow](skills/commit-workflow/SKILL.md)                           | 対象差分と検証結果を確認してコミットを作成                                        |
 | [pull-request-workflow](skills/pull-request-workflow/SKILL.md)               | GitHub PRの準備・作成・更新                                                       |
 | [code-review-workflow](skills/code-review-workflow/SKILL.md)                 | 差分の正確性、回帰リスク、テスト不足をレビュー                                    |
@@ -34,6 +35,8 @@ skills-repository/
 └── skills/
     ├── branch-workflow/
     │   └── SKILL.md
+    ├── worktree-cleanup/
+    │   └── SKILL.md
     ├── frontend-performance-tuning/
     │   ├── SKILL.md
     │   └── references/
@@ -42,7 +45,7 @@ skills-repository/
     │   ├── SKILL.md
     │   └── references/
     │       └── report-format.md
-    └── …（全16スキル）
+    └── …（全17スキル）
 ```
 
 `SKILL.md` のYAML frontmatterにスキル名と説明、本文に利用場面と手順を記載しています。付属資料はスキルディレクトリからの相対パスで参照します。
@@ -57,6 +60,8 @@ skills-repository/
 依頼例：
 
 ```text
+worktree-cleanup を使って、このリポジトリの作業用ワークツリーを調べ、削除できる候補を提示してください。
+
 test-strategy を使って、今回の変更に必要なテスト種別と不足ケースを整理してください。
 
 frontend-context-engineering を使って、対象画面の改修に必要な情報を調べ、実装前のブリーフに整理してください。
